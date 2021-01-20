@@ -15,14 +15,14 @@ We are going to use a docker image to execute the integration test suite against
 
 ## CDP4&reg; Services
 
-The purpose of the integration test suite is to test the CDP4&reg; Services. Therefore we must make sure to start them. Make sure that the url of the database is known to the CDP4&reg; Services by updating the `settings.json` file of the CDP4&reg; Services project.
+The purpose of the integration test suite is to test the CDP4&reg; Services. Therefore we must make sure to start them. Make sure that the URL of the database is known to the CDP4&reg; Services by updating the `settings.json` file of the CDP4&reg; Services project.
 
-> The updated settings file should not be commited to the git repository
+> The updated settings file should not be committed to the git repository
 
   - start Visual Studio as Administrator
   - update the settings.json file of the CDP4&reg; Services
   - Rebuild the solution in Debug mode in case you want to debug them while the tests are running
-  - Start the servives from Visual Studio (F5)
+  - Start the services from Visual Studio (F5)
 
 ## Seed test data
 
@@ -36,7 +36,7 @@ Before the test suite can be executed the test data needs to be seeded. This is 
 # Execute Integration test suite
 
   - Open the integration test solution using Visual Studio 2019
-  - Make sure that the integratino test suite settings connect to your local instance by updating the settings.json file
+  - Make sure that the integration test suite settings connect to your local instance by updating the settings.json file
   - run all the tests and verify that all tests are passing
 
-> The updated settings file should not be commited to the git repository
+> The updated settings file should not be committed to the git repository
