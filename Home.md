@@ -20,11 +20,12 @@ The purpose of the integration test suite is to test the CDP4&reg; Services. The
 > ⚠️ The updated settings file should not be committed to the git repository
 
   - start Visual Studio as Administrator
-  - update the `CDP4WebServices.API/config_debug.json` file of the CDP4&reg; Services
+  - update the `CDP4WebServices.API/config_test.json` file of the CDP4&reg; Services
     - ensure `Backtier.HostName` points to your locally running database instance
     - ensure `Backtier.IsDbSeedEnabled` is set to `true`
     - ensure `Backtier.IsDbRestoreEnabled` is set to `true`
-  - Rebuild the solution in Debug mode in case you want to debug them while the tests are running
+    - ensure `Changelog.CollectChanges` is set to `true`
+  - Rebuild the solution in Test mode in case you want to debug them while the tests are running
   - Start the services from Visual Studio (F5)
 
 ## Seed test data
