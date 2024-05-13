@@ -1,7 +1,7 @@
 # Tools
 
-  - [Visual Studio 2019](https://visualstudio.microsoft.com/vs/)
-  - [Docker Desktop](https://www.docker.com/products/docker-desktop) or [Docker Toolbox](https://docs.docker.com/toolbox/)
+  - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
+  - [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
 # Environment Setup
 
