@@ -11,7 +11,7 @@ We are going to use a docker image to execute the integration test suite against
 
   - Pull the Docker image: `docker pull stariongroup/cdp4-test-database-community-edition:4.0.0`
   - Create the CDP4 docker network: `docker network create cdp4`
-  - Start the docker container: `docker run -p 5432:5432 --tmpfs /var/lib/postgresql/data:rw -it -d --name cdp4-test-database-community-edition --net cdp4 stariongroup/cdp4-test-database-community-edition:4.0.0`
+  - Start the docker container: `docker run -p 5432:5432 --tmpfs /var/lib/postgresql/data:rw -it -d --name cdp4-test-database-community-edition --net cdp4 -e POSTGRESS_PASSWORD=cdp4 stariongroup/cdp4-test-database-community-edition:4.0.0`
 
 ## CDP4&reg; Services
 
